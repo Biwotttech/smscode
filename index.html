@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iten Boys High School – Student Management System</title>
+<meta name="description" content="A desktop Student Management System for a Kenyan secondary school, built with Visual Basic 6.0 and Microsoft Access. KNEC Diploma in ICT project.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🎓</text></svg>">
+<style>
+:root{
+  --bg:#f7f8fb; --surface:#ffffff; --text:#1c2333; --muted:#566074; --line:#dde2ec;
+  --brand:#1f4e9c; --brand-text:#ffffff; --accent:#e9f0fc; --code-bg:#f1f3f8;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1420; --surface:#171e2e; --text:#e8ecf5; --muted:#a3adc2; --line:#2a3349;
+    --brand:#6ea0ff; --brand-text:#0f1420; --accent:#1b2640; --code-bg:#0c111c;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--brand)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid var(--line);background:var(--surface)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{font-weight:700}
+nav a{margin-left:16px;text-decoration:none;color:var(--muted);font-size:.95rem}
+nav a:hover{color:var(--brand)}
+.hero{padding:64px 0 48px;text-align:center}
+.tag{display:inline-block;background:var(--accent);color:var(--brand);padding:4px 12px;border-radius:999px;font-size:.85rem;font-weight:600}
+h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.15;margin:16px 0 12px}
+.lead{max-width:680px;margin:0 auto 26px;color:var(--muted);font-size:1.1rem}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 22px;border-radius:8px;font-weight:600;text-decoration:none;border:1px solid var(--brand)}
+.btn.primary{background:var(--brand);color:var(--brand-text)}
+.btn.ghost{color:var(--brand);background:transparent}
+.notice{max-width:720px;margin:26px auto 0;padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--muted);font-size:.9rem}
+section{padding:44px 0}
+section h2{font-size:1.6rem;margin:0 0 8px}
+section .sub{color:var(--muted);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card ul{margin:6px 0 0;padding-left:18px;color:var(--muted);font-size:.95rem}
+.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-top:8px}
+.stat{text-align:center;padding:16px;border-radius:12px;background:var(--accent)}
+.stat b{display:block;font-size:1.8rem;color:var(--brand)}
+.stat span{color:var(--muted);font-size:.9rem}
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:8px 12px;text-align:left}
+th{background:var(--accent)}
+pre{background:var(--code-bg);border:1px solid var(--line);border-radius:10px;padding:16px;overflow-x:auto;font-size:.82rem;line-height:1.45;margin:0}
+code{font-family:Consolas,"Courier New",monospace}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;align-items:start}
+ol.steps{padding-left:20px;margin:0}
+ol.steps li{margin-bottom:8px}
+footer{padding:30px 0;color:var(--muted);text-align:center;font-size:.9rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logo">🎓 Iten Boys SMS</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#roles">Roles</a>
+      <a href="#sample">Sample report</a>
+      <a href="#start">Get started</a>
+      <a href="#tech">Technology</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <span class="tag">KNEC Diploma in ICT · March 2026</span>
+    <h1>Student Management System<br>for Iten Boys High School</h1>
+    <p class="lead">A secure desktop system that replaces paper registers and hand-written report forms. It manages student records, examinations, attendance and fees, and prints reports in seconds.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://github.com/YOUR-USERNAME/YOUR-REPOSITORY">View source on GitHub</a>
+      <a class="btn ghost" href="#start">How to run it</a>
+    </div>
+    <p class="notice">This is a desktop program for Windows (Visual Basic 6.0 and Microsoft Access). This page describes it. The program itself is downloaded from GitHub and does not run in a browser.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>The problem</h2>
+    <p class="sub">Iten Boys High School managed admissions, marks, attendance, fees and report forms on paper. That is slow, error-prone, hard to search and insecure. This system automates the work and gives staff accurate records and printable reports.</p>
+    <div class="stats">
+      <div class="stat"><b>12</b><span>database tables (3NF)</span></div>
+      <div class="stat"><b>13</b><span>forms</span></div>
+      <div class="stat"><b>3</b><span>user roles</span></div>
+      <div class="stat"><b>6</b><span>printable reports</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <h2>Features</h2>
+    <p class="sub">Everything the school office needs in one program.</p>
+    <div class="grid">
+      <div class="card"><h3>🔐 Security</h3><ul><li>SHA-256 hashed passwords</li><li>Lockout after 3 failed logins</li><li>Role-based menus</li><li>Parameterised queries</li><li>Automatic backup on exit</li></ul></div>
+      <div class="card"><h3>👤 Records</h3><ul><li>Students, parents and teachers</li><li>Subjects taught by each teacher</li><li>Search and input validation</li></ul></div>
+      <div class="card"><h3>📝 Examinations</h3><ul><li>CAT, mid-term and end-term exams</li><li>Up to 14 subjects, marks 0–100</li><li>Total, mean, KCSE grade, points, class position and remark</li></ul></div>
+      <div class="card"><h3>📅 Attendance</h3><ul><li>Daily class register</li><li>Present, Absent, Late, Excused</li><li>Summary by class and date range</li></ul></div>
+      <div class="card"><h3>💰 Fees</h3><ul><li>Fee structure per form and term</li><li>Payments with receipt numbers</li><li>Automatic balances and defaulters list</li></ul></div>
+      <div class="card"><h3>🖨️ Reports</h3><ul><li>Report card and merit list</li><li>Class list and attendance summary</li><li>Fee statement and receipt</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="roles" class="alt">
+  <div class="wrap">
+    <h2>User roles</h2>
+    <p class="sub">Each person sees only the menus they need.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Role</th><th>Can do</th></tr></thead>
+        <tbody>
+          <tr><td><b>Administrator</b></td><td>Everything: users, backup, fee structure, add / edit / delete records, all reports</td></tr>
+          <tr><td><b>Teacher</b></td><td>View students, enter marks, record attendance, academic reports, class lists</td></tr>
+          <tr><td><b>Finance</b></td><td>View students, record fee payments, fee reports, class lists</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="sample">
+  <div class="wrap">
+    <h2>Sample output</h2>
+    <p class="sub">A report form as the system prints it, shown here with fictional data. Grades follow the KCSE scale.</p>
+    <div class="two">
+      <pre>        ITEN BOYS HIGH SCHOOL
+         STUDENT REPORT FORM
+=====================================
+Name  : JOHN KIPKORIR
+Adm No: 1234     Class: 3 East
+Exam  : 2026 Term 1 Endterm
+-------------------------------------
+SUBJECT                MARKS   GRADE
+-------------------------------------
+English                   72      B+
+Kiswahili                 68       B
+Mathematics               81       A
+Biology                   64      B-
+Physics                   59      C+
+Chemistry                 66       B
+-------------------------------------
+TOTAL MARKS              410
+MEAN MARK              68.33
+MEAN GRADE / POINTS        B       9
+POSITION IN CLASS     4 of 42
+-------------------------------------
+REMARKS: Very good. Aim even higher.</pre>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Mean</th><th>Grade</th><th>Points</th></tr></thead>
+          <tbody>
+            <tr><td>80–100</td><td>A</td><td>12</td></tr><tr><td>75–79</td><td>A-</td><td>11</td></tr>
+            <tr><td>70–74</td><td>B+</td><td>10</td></tr><tr><td>65–69</td><td>B</td><td>9</td></tr>
+            <tr><td>60–64</td><td>B-</td><td>8</td></tr><tr><td>55–59</td><td>C+</td><td>7</td></tr>
+            <tr><td>50–54</td><td>C</td><td>6</td></tr><tr><td>45–49</td><td>C-</td><td>5</td></tr>
+            <tr><td>40–44</td><td>D+</td><td>4</td></tr><tr><td>35–39</td><td>D</td><td>3</td></tr>
+            <tr><td>30–34</td><td>D-</td><td>2</td></tr><tr><td>0–29</td><td>E</td><td>1</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="start" class="alt">
+  <div class="wrap">
+    <h2>Get started</h2>
+    <p class="sub">Requirements: Windows XP SP3 or later and Visual Basic 6.0. Microsoft Access is not needed.</p>
+    <div class="two">
+      <ol class="steps">
+        <li>Download or clone the repository from GitHub.</li>
+        <li>Open <code>SchoolSMS.vbp</code> in Visual Basic 6.0.</li>
+        <li>If asked, add the reference <em>Microsoft ActiveX Data Objects 2.8 Library</em>.</li>
+        <li>Press <b>F5</b>. On the first run the program creates its database and asks you to set the administrator password.</li>
+        <li>Log in as <code>admin</code>, set the fee structure, then add parents, students and teachers.</li>
+      </ol>
+      <div class="card">
+        <h3>Data protection</h3>
+        <p style="margin:6px 0 0;color:var(--muted);font-size:.95rem">Student records are personal data, many of them about minors. Keep the database file and the backup folder off public repositories, and follow Kenya's Data Protection Act, 2019.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tech">
+  <div class="wrap">
+    <h2>Technology and design</h2>
+    <div class="table-wrap">
+      <table>
+        <tbody>
+          <tr><th>Front end</th><td>Microsoft Visual Basic 6.0</td></tr>
+          <tr><th>Database</th><td>Microsoft Access file (Jet 4.0 and ADO 2.8), normalised to Third Normal Form</td></tr>
+          <tr><th>Hashing</th><td>SHA-256 through the Windows CryptoAPI</td></tr>
+          <tr><th>Reports</th><td>Plain-text layout printed with the VB Printer object</td></tr>
+          <tr><th>Tables</th><td>Users, Students, Parents, Teachers, Subjects, TeacherSubjects, Exams, Results, GradeScale, Attendance, FeeStructure, Fees</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sub" style="margin-top:18px"><b>Roadmap:</b> server database for many users, web and mobile access for parents, SMS notifications, M-Pesa fee payments, and a port to a supported platform such as .NET.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Built by <b>Kelvin Biwott Mutai</b> · KNEC Diploma in ICT, March 2026 · Supervisor: Mr. Kiprono</p>
+    <p>Thanks to the staff of Iten Boys High School.</p>
+  </div>
+</footer>
+
+</body>
+</html>
